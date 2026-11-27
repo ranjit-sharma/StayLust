@@ -1,4 +1,4 @@
-# 🏡 StayLust — Full-Stack Travel & Vacation Rental Platform
+# 🏡 StayLust — Full-Stack Travel & Vacation Rental Platform.
 
 ---
 
